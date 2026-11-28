@@ -24,13 +24,13 @@ export default function Header() {
         <div className="flex items-center gap-3">
           <img
             src={logo_image}
-            alt="logo"
+            alt="Logo Scouts Gooreind"
             className="w-16 h-16 rounded"
           />
           <div>
-            <h1 className="font-bold text-2xl sm:text-3xl md:text-4xl m-0">
+            <p className="font-bold text-2xl sm:text-3xl md:text-4xl m-0">
               Scouts Gooreind
-            </h1>
+            </p>
             <small className="text-sm text-gray-500">71ste St. Jozef</small>
           </div>
         </div>

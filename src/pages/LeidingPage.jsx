@@ -114,12 +114,14 @@ export default function LeidingPage() {
                   <div className="w-full aspect-square bg-green-200 flex items-center justify-center overflow-hidden">
                     {member.image ? (
                       <img
+                        loading="lazy"
                         src={member.image}
                         alt={member.name}
                         className="w-full h-full object-contain object-center"
                       />
                     ) : (
                       <img
+                        loading="lazy"
                         src={jefkeLogo}
                         alt=""
                         aria-hidden="true"

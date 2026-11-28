@@ -112,6 +112,7 @@ export default function VerhuurPage() {
                 className="h-64 w-96 flex-shrink-0 overflow-hidden rounded-lg shadow-md"
               >
                 <img
+                        loading="lazy"
                   src={image.src}
                   alt={image.alt}
                   className="h-full w-full transform object-cover transition-transform duration-300 hover:scale-105"

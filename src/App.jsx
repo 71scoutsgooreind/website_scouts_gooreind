@@ -18,28 +18,60 @@ import UniformPage from "./pages/UniformPage";
 import OudercomitéPage from "./pages/OudercomitéPage";
 import GDPRPage from "./pages/GDPRPage";
 import VerhuurPage from "./pages/VerhuurPage";
+import NietGevondenPage from "./pages/NietGevondenPage";
+import { zoekPagina, nietGevonden, canoniekeUrl } from "./seo";
 
-// Titel in het browsertabblad per pagina
-const paginaTitels = {
-  "/": "Scouts Gooreind",
-  "/jefke": "Jefke – Scouts Gooreind",
-  "/leiding": "Leiding – Scouts Gooreind",
-  "/groepen": "Takken – Scouts Gooreind",
-  "/inschrijven": "Inschrijven – Scouts Gooreind",
-  "/uniform": "Uniform – Scouts Gooreind",
-  "/verhuur": "Verhuur – Scouts Gooreind",
-  "/oudercomité": "Oudercomité – Scouts Gooreind",
-  "/gdpr": "GDPR – Scouts Gooreind",
-};
+// Zet of maakt een <meta>- of <link>-tag in de <head>
+function zetHeadTag(selector, maak, attribuut, waarde) {
+  let tag = document.head.querySelector(selector);
+  if (!tag) {
+    tag = maak();
+    document.head.appendChild(tag);
+  }
+  tag.setAttribute(attribuut, waarde);
+}
 
-// Zet de tabtitel en scrollt bij een nieuwe pagina naar boven
+function zetMeta(sleutel, waarde, soort = "name") {
+  zetHeadTag(
+    `meta[${soort}="${sleutel}"]`,
+    () => {
+      const m = document.createElement("meta");
+      m.setAttribute(soort, sleutel);
+      return m;
+    },
+    "content",
+    waarde
+  );
+}
+
+// Zet titel, beschrijving en canonieke link van de pagina en scrollt bij
+// een nieuwe pagina naar boven
 // (of naar het juiste stuk als de link een #anker heeft).
 function PaginaWissel() {
   const { pathname, hash } = useLocation();
 
   useEffect(() => {
-    const pad = decodeURIComponent(pathname).replace(/\/$/, "") || "/";
-    document.title = paginaTitels[pad] ?? "Scouts Gooreind";
+    const pagina = zoekPagina(pathname);
+    const gegevens = pagina ?? nietGevonden;
+    document.title = gegevens.titel;
+    zetMeta("description", gegevens.beschrijving);
+    zetMeta("og:title", gegevens.titel, "property");
+    zetMeta("og:description", gegevens.beschrijving, "property");
+    zetMeta("robots", pagina ? "index, follow" : "noindex");
+    if (pagina) {
+      const url = canoniekeUrl(pagina.pad);
+      zetMeta("og:url", url, "property");
+      zetHeadTag(
+        'link[rel="canonical"]',
+        () => {
+          const l = document.createElement("link");
+          l.setAttribute("rel", "canonical");
+          return l;
+        },
+        "href",
+        url
+      );
+    }
   }, [pathname]);
 
   useEffect(() => {
@@ -56,9 +88,11 @@ function PaginaWissel() {
   return null;
 }
 
-export default function App() {
+// De volledige site zonder router, zodat dezelfde inhoud ook tijdens de build
+// als HTML kan worden opgebouwd (zie src/entry-server.jsx).
+export function AppInhoud() {
   return (
-    <Router>
+    <>
       <PaginaWissel />
       <div className="flex min-h-screen flex-col bg-green-900 font-sans text-gray-800">
         <Header />
@@ -73,11 +107,20 @@ export default function App() {
             <Route path="/verhuur" element={<VerhuurPage />} />
             <Route path="/oudercomité" element={<OudercomitéPage />} />
             <Route path="/gdpr" element={<GDPRPage />} />
+            <Route path="*" element={<NietGevondenPage />} />
           </Routes>
         </main>
         <Footer />
       </div>
       <Analytics />
+    </>
+  );
+}
+
+export default function App() {
+  return (
+    <Router>
+      <AppInhoud />
     </Router>
   );
 }
