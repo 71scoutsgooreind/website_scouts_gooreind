@@ -22,9 +22,7 @@ import {
   FaUtensils,
   FaWineBottle,
   FaHandshake,
-  FaFileDownload,
 } from "react-icons/fa";
-import sponsorFlyer from "../assets/pdfs/flyer sponsoring scouts.pdf";
 
 const sponsors = [
   { naam: "Carrefour market Gooreind", activiteit: "Supermarkt", icoon: FaShoppingBasket },
@@ -374,25 +372,6 @@ export default function HomePage() {
             );
           })}
         </ul>
-
-        <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center gap-4 rounded-xl border border-dashed border-green-300 bg-white/70 p-6 text-center sm:flex-row sm:justify-between sm:text-left">
-          <div>
-            <p className="text-lg font-bold text-green-900">Ook sponsor worden?</p>
-            <p className="text-sm text-gray-600">
-              Steun de scouts en zet je zaak in de kijker. Bekijk onze
-              sponsorflyer voor alle mogelijkheden.
-            </p>
-          </div>
-          <a
-            href={sponsorFlyer}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-green-600 px-6 py-3 font-bold text-white shadow-md transition hover:bg-green-700 focus:outline-none focus:ring-4 focus:ring-green-400"
-          >
-            <FaFileDownload className="h-4 w-4" aria-hidden="true" />
-            Sponsorflyer
-          </a>
-        </div>
       </section>
     </>
   );
