@@ -1,5 +1,18 @@
 import React from "react";
 import { leidingData } from "../assets/leiding";
+import jefkeLogo from "../assets/images/algemeen/JEFKELOGO.svg";
+
+// Korte namen voor de knoppen bovenaan de pagina
+const knopLabels = {
+  "Kapoenen leiding": "Kapoenen",
+  "Welka leiding": "Welka's",
+  Wolvenleiding: "Wolven",
+  Jonggiverleiding: "Jonggivers",
+  Giverleiding: "Givers",
+  "Jin leiding": "Jins",
+};
+
+const sectieId = (title) => title.toLowerCase().replace(/\s/g, "-");
 
 // A helper to render contact info as clickable links
 const ContactInfo = ({ detail }) => {
@@ -57,11 +70,34 @@ export default function LeidingPage() {
           </h1>
         </div>
 
+        <nav
+          aria-label="Spring naar tak"
+          className="mx-auto mb-4 flex max-w-4xl flex-wrap justify-center gap-2"
+        >
+          {leidingData.map((group) => (
+            <a
+              key={group.title}
+              href={`#${sectieId(group.title)}`}
+              onClick={(e) => {
+                e.preventDefault();
+                const id = sectieId(group.title);
+                document
+                  .getElementById(id)
+                  ?.scrollIntoView({ behavior: "smooth" });
+                window.history.replaceState(null, "", `#${id}`);
+              }}
+              className="rounded-full border border-green-600 bg-green-800 px-4 py-2 text-sm font-semibold text-green-50 transition hover:bg-green-50 hover:text-green-900"
+            >
+              {knopLabels[group.title] ?? group.title}
+            </a>
+          ))}
+        </nav>
+
         {leidingData.map((group) => (
           <section
             key={group.title}
-            id={group.title.toLowerCase().replace(/\s/g, "-")}
-            className="my-16"
+            id={sectieId(group.title)}
+            className="my-16 scroll-mt-32"
           >
             <h2 className="text-3xl font-bold text-green-50 text-center mb-10 border-b-2 border-green-700 pb-2">
               {group.title}
@@ -83,7 +119,12 @@ export default function LeidingPage() {
                         className="w-full h-full object-contain object-center"
                       />
                     ) : (
-                      <span className="text-green-600"></span>
+                      <img
+                        src={jefkeLogo}
+                        alt=""
+                        aria-hidden="true"
+                        className="h-2/3 w-2/3 object-contain opacity-80"
+                      />
                     )}
                   </div>
 
