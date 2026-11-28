@@ -1,31 +1,59 @@
 import React from "react";
 import trooperImage from "../assets/images/algemeen/Trooper.avif";
 import heroImage from "../assets/images/algemeen/GROEPSFOTO.jpeg";
+import {
+  FaBeer,
+  FaBicycle,
+  FaBolt,
+  FaBreadSlice,
+  FaCalculator,
+  FaCoffee,
+  FaCut,
+  FaDumbbell,
+  FaGlassCheers,
+  FaHardHat,
+  FaHotel,
+  FaLightbulb,
+  FaPalette,
+  FaPrescriptionBottleAlt,
+  FaShoppingBasket,
+  FaSpa,
+  FaTruck,
+  FaUtensils,
+  FaWineBottle,
+  FaHandshake,
+  FaFileDownload,
+} from "react-icons/fa";
+import sponsorFlyer from "../assets/pdfs/flyer sponsoring scouts.pdf";
 
 const sponsors = [
-  { naam: "Carrefour market Gooreind", activiteit: "Supermarkt" },
-  { naam: "Fitness Martinique", activiteit: "Fitness" },
-  { naam: "Gooreind Pharma", activiteit: "Apotheek" },
-  { naam: "HLB Belgium", activiteit: "Accountancy" },
-  { naam: "Transport Van Aperen", activiteit: "Transport" },
-  { naam: "Studio Vero", activiteit: "Grafische studio" },
-  { naam: "Fietsen Rombouts", activiteit: "Fietsenmaker" },
-  { naam: "Kochsegoed", activiteit: "Lunchcafé" },
-  { naam: "Kolibrie Creaties", activiteit: "Creatief bureau" },
-  { naam: "KOBRE", activiteit: "Elektriciteitswerken" },
-  { naam: "VVH & P", activiteit: "Accountancy" },
-  { naam: "FiduFin", activiteit: "Boekhouding & belastingadvies" },
-  { naam: "Apotheek Dorien Olyslager", activiteit: "Apotheek" },
-  { naam: "Kapsalon Jaras", activiteit: "Kapsalon" },
-  { naam: "Bouwadvies PV", activiteit: "Bouwadvies & keuringen" },
-  { naam: "Il Divino di Milano", activiteit: "Restaurant" },
-  { naam: "Café De Klok", activiteit: "Café" },
-  { naam: "Wouters", activiteit: "Bakkerij" },
-  { naam: "Van Oevelen", activiteit: "Drankenhandel" },
-  { naam: "Extreme Events", activiteit: "Evenementen" },
-  { naam: "Klokkenhof", activiteit: "Hotel & restaurant" },
-  { naam: "Clinic Esthetic", activiteit: "Schoonheidssalon" },
+  { naam: "Carrefour market Gooreind", activiteit: "Supermarkt", icoon: FaShoppingBasket },
+  { naam: "Fitness Martinique", activiteit: "Fitness", icoon: FaDumbbell },
+  { naam: "Gooreind Pharma", activiteit: "Apotheek", icoon: FaPrescriptionBottleAlt },
+  { naam: "HLB Belgium", activiteit: "Accountancy", icoon: FaCalculator },
+  { naam: "Transport Van Aperen", activiteit: "Transport", icoon: FaTruck },
+  { naam: "Studio Vero", activiteit: "Grafische studio", icoon: FaPalette },
+  { naam: "Fietsen Rombouts", activiteit: "Fietsenmaker", icoon: FaBicycle },
+  { naam: "Kochsegoed", activiteit: "Lunchcafé", icoon: FaCoffee },
+  { naam: "Kolibrie Creaties", activiteit: "Creatief bureau", icoon: FaLightbulb },
+  { naam: "KOBRE", activiteit: "Elektriciteitswerken", icoon: FaBolt },
+  { naam: "VVH & P", activiteit: "Accountancy", icoon: FaCalculator },
+  { naam: "FiduFin", activiteit: "Boekhouding & belastingadvies", icoon: FaCalculator },
+  { naam: "Apotheek Dorien Olyslager", activiteit: "Apotheek", icoon: FaPrescriptionBottleAlt },
+  { naam: "Kapsalon Jaras", activiteit: "Kapsalon", icoon: FaCut },
+  { naam: "Bouwadvies PV", activiteit: "Bouwadvies & keuringen", icoon: FaHardHat },
+  { naam: "Il Divino di Milano", activiteit: "Restaurant", icoon: FaUtensils },
+  { naam: "Café De Klok", activiteit: "Café", icoon: FaBeer },
+  { naam: "Wouters", activiteit: "Bakkerij", icoon: FaBreadSlice },
+  { naam: "Van Oevelen", activiteit: "Drankenhandel", icoon: FaWineBottle },
+  { naam: "Extreme Events", activiteit: "Evenementen", icoon: FaGlassCheers },
+  { naam: "Klokkenhof", activiteit: "Hotel & restaurant", icoon: FaHotel },
+  { naam: "Clinic Esthetic", activiteit: "Schoonheidssalon", icoon: FaSpa },
 ];
+
+const gesorteerdeSponsors = [...sponsors].sort((a, b) =>
+  a.naam.localeCompare(b.naam, "nl", { sensitivity: "base" })
+);
 
 export default function HomePage() {
   return (
@@ -306,29 +334,64 @@ export default function HomePage() {
       {/* Sponsors Sectie */}
       <section
         id="sponsors"
-        className="my-12 rounded-xl bg-green-50 p-8 shadow-lg"
+        className="my-12 rounded-xl bg-green-50 p-8 shadow-lg md:p-10"
       >
-        <h3 className="mb-3 text-center text-3xl font-bold text-green-900">
-          Onze Sponsors
-        </h3>
-        <p className="mx-auto mb-8 max-w-2xl text-center text-gray-600">
-          Hartelijk dank aan alle lokale handelaars en bedrijven die Scouts Gooreind steunen!
-        </p>
+        <div className="mx-auto mb-10 max-w-2xl text-center">
+          <span className="inline-flex items-center gap-2 rounded-full bg-green-100 px-4 py-1 text-sm font-semibold uppercase tracking-wide text-green-800">
+            <FaHandshake className="h-4 w-4" aria-hidden="true" />
+            Met dank aan
+          </span>
+          <h3 className="mt-4 text-3xl font-bold text-green-900">
+            Onze Sponsors
+          </h3>
+          <p className="mt-3 text-gray-600">
+            Hartelijk dank aan alle lokale handelaars en bedrijven die Scouts
+            Gooreind steunen! Dankzij hen kunnen we elk jaar weer op kamp,
+            materiaal aankopen en ons lokaal onderhouden.
+          </p>
+        </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 max-w-6xl mx-auto">
-          {sponsors.map((sponsor) => (
-            <div
-              key={sponsor.naam}
-              className="flex flex-col items-center justify-center rounded-lg bg-white p-4 text-center shadow-sm border border-green-200 transition hover:shadow-md hover:border-green-400 min-h-[100px]"
-            >
-              <span className="font-bold text-green-900 text-base leading-snug">
-                {sponsor.naam}
-              </span>
-              <span className="mt-1 text-xs text-gray-500 font-medium leading-tight">
-                {sponsor.activiteit}
-              </span>
-            </div>
-          ))}
+        <ul className="mx-auto flex max-w-6xl flex-wrap justify-center gap-3 sm:gap-4">
+          {gesorteerdeSponsors.map(({ naam, activiteit, icoon }) => {
+            const Icoon = icoon;
+            return (
+              <li
+                key={naam}
+                className="group flex w-[calc(50%-0.375rem)] flex-col items-center gap-2 p-3 text-center sm:w-[calc(50%-0.5rem)] sm:flex-row sm:gap-4 sm:p-4 sm:text-left lg:w-[calc((100%-2rem)/3)] xl:w-[calc((100%-3rem)/4)] rounded-xl border border-green-100 bg-white shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-green-300 hover:shadow-md"
+              >
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700 transition-colors duration-200 group-hover:bg-green-600 group-hover:text-white">
+                  <Icoon className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <div className="min-w-0">
+                  <p className="text-sm font-bold leading-snug text-green-900 sm:text-base">
+                    {naam}
+                  </p>
+                  <p className="mt-0.5 text-xs leading-tight text-gray-500 sm:text-sm">
+                    {activiteit}
+                  </p>
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+
+        <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center gap-4 rounded-xl border border-dashed border-green-300 bg-white/70 p-6 text-center sm:flex-row sm:justify-between sm:text-left">
+          <div>
+            <p className="text-lg font-bold text-green-900">Ook sponsor worden?</p>
+            <p className="text-sm text-gray-600">
+              Steun de scouts en zet je zaak in de kijker. Bekijk onze
+              sponsorflyer voor alle mogelijkheden.
+            </p>
+          </div>
+          <a
+            href={sponsorFlyer}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-green-600 px-6 py-3 font-bold text-white shadow-md transition hover:bg-green-700 focus:outline-none focus:ring-4 focus:ring-green-400"
+          >
+            <FaFileDownload className="h-4 w-4" aria-hidden="true" />
+            Sponsorflyer
+          </a>
         </div>
       </section>
     </>
