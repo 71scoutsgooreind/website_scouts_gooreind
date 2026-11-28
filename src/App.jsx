@@ -71,6 +71,8 @@ function PaginaWissel() {
         "href",
         url
       );
+    } else {
+      document.head.querySelector('link[rel="canonical"]')?.remove();
     }
   }, [pathname]);
 
