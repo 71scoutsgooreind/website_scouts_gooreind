@@ -29,7 +29,7 @@ const paginaTitels = {
   "/uniform": "Uniform – Scouts Gooreind",
   "/verhuur": "Verhuur – Scouts Gooreind",
   "/oudercomité": "Oudercomité – Scouts Gooreind",
-  "/gdpr": "GDPR – Scouts Gooreind",
+  "/gdpr": "GDPR & reglementen – Scouts Gooreind",
 };
 
 // Zet de tabtitel en scrollt bij een nieuwe pagina naar boven
