@@ -55,7 +55,8 @@ export default function UniformPage() {
           {uniformData.merchandise.items.map((item) => (
             <div key={item.name} className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
               <div className="flex justify-center">
-                <img src={item.image} alt={item.name} className="rounded-lg shadow-md max-h-96" />
+                <img
+                        loading="lazy" src={item.image} alt={item.name} className="rounded-lg shadow-md max-h-96" />
               </div>
               <div>
                 <h3 className="text-2xl font-bold text-green-800 mb-4">{item.name}</h3>

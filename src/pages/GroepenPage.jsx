@@ -40,6 +40,7 @@ export default function GroepenPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
                 <div className={`flex justify-center ${index % 2 !== 0 ? "md:order-last" : ""}`}>
                   <img
+                        loading="lazy"
                     src={group.image}
                     alt={`Groepsfoto ${group.title}`}
                     className="rounded-lg shadow-md max-h-96 w-full object-cover"

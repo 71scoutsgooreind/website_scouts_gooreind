@@ -85,6 +85,10 @@ export default function HomePage() {
           <h1 className="text-5xl font-extrabold tracking-tight">
             WELKOM BIJ SCOUTS GOOREIND
           </h1>
+          <p className="mt-3 max-w-2xl text-lg font-medium text-green-50">
+            Scouts en Gidsen 71ste St.-Jozef: spel en avontuur in Gooreind
+            (Wuustwezel), van het 1ste leerjaar tot het 6de middelbaar.
+          </p>
         </div>
       </section>
 
@@ -93,16 +97,16 @@ export default function HomePage() {
         id="evenementen"
         className="my-12 rounded-xl bg-green-50 p-8 shadow-lg"
       >
-        <h3 className="mb-8 text-center text-3xl font-bold text-green-900">
+        <h2 className="mb-8 text-center text-3xl font-bold text-green-900">
           Komende Evenementen & Datums
-        </h3>
+        </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto items-stretch">
           {/* Kalender / Activiteiten */}
           <div className="bg-white rounded-lg p-6 shadow-md border border-green-200 flex flex-col">
-            <h4 className="text-xl font-bold text-green-800 mb-4 border-b pb-2">
+            <h3 className="text-xl font-bold text-green-800 mb-4 border-b pb-2">
               📅 Algemene Evenementen & Kampen
-            </h4>
+            </h3>
             <ul className="space-y-3 text-gray-700 flex-grow">
               <li className="flex items-center justify-between gap-3 bg-green-50 px-3 py-3 min-h-[52px] rounded-md sm:px-4">
                 <span className="min-w-0 text-sm font-semibold text-green-900 sm:text-base">Jincafé</span>
@@ -145,9 +149,9 @@ export default function HomePage() {
 
           {/* Takkenweekenden (van jong naar oud) */}
           <div className="bg-white rounded-lg p-6 shadow-md border border-green-200 flex flex-col">
-            <h4 className="text-xl font-bold text-green-800 mb-4 border-b pb-2">
+            <h3 className="text-xl font-bold text-green-800 mb-4 border-b pb-2">
               ⛺ Takkenweekenden
-            </h4>
+            </h3>
             <ul className="space-y-3 text-gray-700 flex-grow">
               <li className="flex items-center justify-between gap-3 bg-green-50 px-3 py-3 min-h-[52px] rounded-md sm:px-4">
                 <span className="min-w-0 text-sm font-semibold text-green-900 sm:text-base">Kapoenen weekend</span>
@@ -195,9 +199,9 @@ export default function HomePage() {
           id="social"
           className="flex flex-col rounded-xl bg-green-50 p-8 shadow-lg"
         >
-          <h3 className="mb-8 text-center text-3xl font-bold text-green-900">
+          <h2 className="mb-8 text-center text-3xl font-bold text-green-900">
             Sociale media
-          </h3>
+          </h2>
           <div className="flex flex-grow items-center justify-center gap-8">
             <a
               href="https://www.facebook.com/scoutsgooreind"
@@ -234,9 +238,9 @@ export default function HomePage() {
           id="mission"
           className="rounded-xl bg-green-50 p-8 shadow-lg md:col-span-2"
         >
-          <h3 className="mb-8 text-center text-3xl font-bold text-green-900">
+          <h2 className="mb-8 text-center text-3xl font-bold text-green-900">
             Missie van Scouts en Gidsen Vlaanderen
-          </h3>
+          </h2>
           <blockquote className="border-l-4 border-green-700 pl-4 italic text-gray-700">
             Wij zijn scouts en gidsen, meisjes en jongens,<br />
             elk met een eigen verhaal. Iedereen kan erbij.<br />
@@ -257,9 +261,9 @@ export default function HomePage() {
       <section id="trooper" className="my-12 rounded-xl bg-green-50 p-8 shadow-lg">
         <div className="grid grid-cols-1 items-center gap-8 md:grid-cols-3">
           <div className="md:col-span-2 flex flex-col items-center text-center">
-            <h3 className="mb-8 text-3xl font-bold text-green-900">
+            <h2 className="mb-8 text-3xl font-bold text-green-900">
               Trooper
-            </h3>
+            </h2>
             <p className="max-w-2xl text-gray-700">
               Wilt u scouts Gooreind graag financieel een duwtje in de rug geven
               en shopt u soms wel eens online? Dan is Trooper een fantastische
@@ -279,7 +283,8 @@ export default function HomePage() {
 
           <img
             src={trooperImage}
-            alt="Trooper"
+            loading="lazy"
+            alt="Steun Scouts Gooreind via Trooper"
             className="mx-auto rounded-lg shadow-md"
           />
         </div>
@@ -289,9 +294,9 @@ export default function HomePage() {
         id="groepsadministratie"
         className="my-12 rounded-xl bg-green-50 p-8 shadow-lg"
       >
-        <h3 className="mb-6 text-center text-3xl font-bold text-green-900">
+        <h2 className="mb-6 text-center text-3xl font-bold text-green-900">
           Groepsadministratie
-        </h3>
+        </h2>
 
         <p className="mx-auto max-w-3xl text-center text-gray-700 leading-relaxed">
           Via de Groepsadministratie kunt u zelf eenvoudig de contactgegevens en het
@@ -339,9 +344,9 @@ export default function HomePage() {
             <FaHandshake className="h-4 w-4" aria-hidden="true" />
             Met dank aan
           </span>
-          <h3 className="mt-4 text-3xl font-bold text-green-900">
+          <h2 className="mt-4 text-3xl font-bold text-green-900">
             Onze Sponsors
-          </h3>
+          </h2>
           <p className="mt-3 text-gray-600">
             Hartelijk dank aan alle lokale handelaars en bedrijven die Scouts
             Gooreind steunen! Dankzij hen kunnen we elk jaar weer op kamp,

@@ -49,9 +49,9 @@ export default function GDPRPage() {
       {/* Alcohol / Tabak / Drugs */}
       <div className="py-12">
         <div className="text-center mb-12">
-          <h1 className="text-4xl font-extrabold text-green-50 tracking-tight sm:text-5xl md:text-6xl">
+          <h2 className="text-4xl font-extrabold text-green-50 tracking-tight sm:text-5xl md:text-6xl">
             Alcohol-tabak-drugsbeleid
-          </h1>
+          </h2>
         </div>
 
         <section className="bg-green-50 p-8 rounded-xl shadow-lg">
