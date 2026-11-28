@@ -1,6 +1,6 @@
 import React from "react";
 import trooperImage from "../assets/images/algemeen/Trooper.avif";
-import heroImage from "../assets/images/algemeen/GROEPSFOTO.jpeg";
+import heroImage from "../assets/images/algemeen/GROEPSFOTO.avif";
 import {
   FaBeer,
   FaBicycle,
@@ -104,39 +104,39 @@ export default function HomePage() {
               📅 Algemene Evenementen & Kampen
             </h4>
             <ul className="space-y-3 text-gray-700 flex-grow">
-              <li className="flex justify-between items-center bg-green-50 px-4 py-3 min-h-[52px] rounded-md">
-                <span className="font-semibold text-green-900">Jincafé</span>
-                <span className="bg-green-600 text-white text-sm px-3 py-1.5 rounded-full font-medium whitespace-nowrap min-w-[120px] text-center">
+              <li className="flex items-center justify-between gap-3 bg-green-50 px-3 py-3 min-h-[52px] rounded-md sm:px-4">
+                <span className="min-w-0 text-sm font-semibold text-green-900 sm:text-base">Jincafé</span>
+                <span className="bg-green-600 text-white shrink-0 whitespace-nowrap rounded-full px-2.5 py-1.5 text-center text-xs font-medium sm:min-w-[120px] sm:px-3 sm:text-sm">
                   27 februari
                 </span>
               </li>
-              <li className="flex justify-between items-center bg-green-50 px-4 py-3 min-h-[52px] rounded-md">
-                <span className="font-semibold text-green-900">Paaseierenverkoop</span>
-                <span className="bg-green-600 text-white text-sm px-3 py-1.5 rounded-full font-medium whitespace-nowrap min-w-[120px] text-center">
+              <li className="flex items-center justify-between gap-3 bg-green-50 px-3 py-3 min-h-[52px] rounded-md sm:px-4">
+                <span className="min-w-0 text-sm font-semibold text-green-900 sm:text-base">Paaseierenverkoop</span>
+                <span className="bg-green-600 text-white shrink-0 whitespace-nowrap rounded-full px-2.5 py-1.5 text-center text-xs font-medium sm:min-w-[120px] sm:px-3 sm:text-sm">
                   13 maart
                 </span>
               </li>
-              <li className="flex justify-between items-center bg-green-50 px-4 py-3 min-h-[52px] rounded-md">
-                <span className="font-semibold text-green-900">Tipsi</span>
-                <span className="bg-green-600 text-white text-sm px-3 py-1.5 rounded-full font-medium whitespace-nowrap min-w-[120px] text-center">
+              <li className="flex items-center justify-between gap-3 bg-green-50 px-3 py-3 min-h-[52px] rounded-md sm:px-4">
+                <span className="min-w-0 text-sm font-semibold text-green-900 sm:text-base">Tipsi</span>
+                <span className="bg-green-600 text-white shrink-0 whitespace-nowrap rounded-full px-2.5 py-1.5 text-center text-xs font-medium sm:min-w-[120px] sm:px-3 sm:text-sm">
                   20 maart
                 </span>
               </li>
-              <li className="flex justify-between items-center bg-green-50 px-4 py-3 min-h-[52px] rounded-md">
-                <span className="font-semibold text-green-900">Zomerbar jins</span>
-                <span className="bg-green-600 text-white text-sm px-3 py-1.5 rounded-full font-medium whitespace-nowrap min-w-[120px] text-center">
+              <li className="flex items-center justify-between gap-3 bg-green-50 px-3 py-3 min-h-[52px] rounded-md sm:px-4">
+                <span className="min-w-0 text-sm font-semibold text-green-900 sm:text-base">Zomerbar jins</span>
+                <span className="bg-green-600 text-white shrink-0 whitespace-nowrap rounded-full px-2.5 py-1.5 text-center text-xs font-medium sm:min-w-[120px] sm:px-3 sm:text-sm">
                   8 mei
                 </span>
               </li>
-              <li className="flex justify-between items-center bg-green-100 px-4 py-3 min-h-[52px] rounded-md border border-green-300">
-                <span className="font-bold text-green-900">Klein kamp</span>
-                <span className="bg-green-700 text-white text-sm px-3 py-1.5 rounded-full font-medium whitespace-nowrap min-w-[120px] text-center">
+              <li className="flex items-center justify-between gap-3 bg-green-100 px-3 py-3 min-h-[52px] rounded-md sm:px-4 border border-green-300">
+                <span className="min-w-0 text-sm font-bold text-green-900 sm:text-base">Klein kamp</span>
+                <span className="bg-green-700 text-white shrink-0 whitespace-nowrap rounded-full px-2.5 py-1.5 text-center text-xs font-medium sm:min-w-[120px] sm:px-3 sm:text-sm">
                   3 – 10 juli
                 </span>
               </li>
-              <li className="flex justify-between items-center bg-green-100 px-4 py-3 min-h-[52px] rounded-md border border-green-300">
-                <span className="font-bold text-green-900">Groot kamp</span>
-                <span className="bg-green-700 text-white text-sm px-3 py-1.5 rounded-full font-medium whitespace-nowrap min-w-[120px] text-center">
+              <li className="flex items-center justify-between gap-3 bg-green-100 px-3 py-3 min-h-[52px] rounded-md sm:px-4 border border-green-300">
+                <span className="min-w-0 text-sm font-bold text-green-900 sm:text-base">Groot kamp</span>
+                <span className="bg-green-700 text-white shrink-0 whitespace-nowrap rounded-full px-2.5 py-1.5 text-center text-xs font-medium sm:min-w-[120px] sm:px-3 sm:text-sm">
                   16 – 26 juli
                 </span>
               </li>
@@ -149,39 +149,39 @@ export default function HomePage() {
               ⛺ Takkenweekenden
             </h4>
             <ul className="space-y-3 text-gray-700 flex-grow">
-              <li className="flex justify-between items-center bg-green-50 px-4 py-3 min-h-[52px] rounded-md">
-                <span className="font-semibold text-green-900">Kapoenen weekend</span>
-                <span className="bg-gray-100 text-gray-700 text-sm px-3 py-1.5 rounded-full font-medium whitespace-nowrap min-w-[120px] text-center border border-gray-200">
+              <li className="flex items-center justify-between gap-3 bg-green-50 px-3 py-3 min-h-[52px] rounded-md sm:px-4">
+                <span className="min-w-0 text-sm font-semibold text-green-900 sm:text-base">Kapoenen weekend</span>
+                <span className="bg-gray-100 text-gray-700 shrink-0 whitespace-nowrap rounded-full px-2.5 py-1.5 text-center text-xs font-medium sm:min-w-[120px] sm:px-3 sm:text-sm border border-gray-200">
                   12 – 14 maart
                 </span>
               </li>
-              <li className="flex justify-between items-center bg-green-50 px-4 py-3 min-h-[52px] rounded-md">
-                <span className="font-semibold text-green-900">Welka weekend</span>
-                <span className="bg-gray-100 text-gray-700 text-sm px-3 py-1.5 rounded-full font-medium whitespace-nowrap min-w-[120px] text-center border border-gray-200">
+              <li className="flex items-center justify-between gap-3 bg-green-50 px-3 py-3 min-h-[52px] rounded-md sm:px-4">
+                <span className="min-w-0 text-sm font-semibold text-green-900 sm:text-base">Welka weekend</span>
+                <span className="bg-gray-100 text-gray-700 shrink-0 whitespace-nowrap rounded-full px-2.5 py-1.5 text-center text-xs font-medium sm:min-w-[120px] sm:px-3 sm:text-sm border border-gray-200">
                   26 – 28 februari
                 </span>
               </li>
-              <li className="flex justify-between items-center bg-green-50 px-4 py-3 min-h-[52px] rounded-md">
-                <span className="font-semibold text-green-900">Wolven weekend</span>
-                <span className="bg-gray-100 text-gray-700 text-sm px-3 py-1.5 rounded-full font-medium whitespace-nowrap min-w-[120px] text-center border border-gray-200">
+              <li className="flex items-center justify-between gap-3 bg-green-50 px-3 py-3 min-h-[52px] rounded-md sm:px-4">
+                <span className="min-w-0 text-sm font-semibold text-green-900 sm:text-base">Wolven weekend</span>
+                <span className="bg-gray-100 text-gray-700 shrink-0 whitespace-nowrap rounded-full px-2.5 py-1.5 text-center text-xs font-medium sm:min-w-[120px] sm:px-3 sm:text-sm border border-gray-200">
                   5 - 7 maart
                 </span>
               </li>
-              <li className="flex justify-between items-center bg-green-50 px-4 py-3 min-h-[52px] rounded-md">
-                <span className="font-semibold text-green-900">Jonggiver weekend</span>
-                <span className="bg-gray-100 text-gray-700 text-sm px-3 py-1.5 rounded-full font-medium whitespace-nowrap min-w-[120px] text-center border border-gray-200">
+              <li className="flex items-center justify-between gap-3 bg-green-50 px-3 py-3 min-h-[52px] rounded-md sm:px-4">
+                <span className="min-w-0 text-sm font-semibold text-green-900 sm:text-base">Jonggiver weekend</span>
+                <span className="bg-gray-100 text-gray-700 shrink-0 whitespace-nowrap rounded-full px-2.5 py-1.5 text-center text-xs font-medium sm:min-w-[120px] sm:px-3 sm:text-sm border border-gray-200">
                   26 – 28 februari
                 </span>
               </li>
-              <li className="flex justify-between items-center bg-green-50 px-4 py-3 min-h-[52px] rounded-md">
-                <span className="font-semibold text-green-900">Giver weekend</span>
-                <span className="bg-gray-100 text-gray-700 text-sm px-3 py-1.5 rounded-full font-medium whitespace-nowrap min-w-[120px] text-center border border-gray-200">
+              <li className="flex items-center justify-between gap-3 bg-green-50 px-3 py-3 min-h-[52px] rounded-md sm:px-4">
+                <span className="min-w-0 text-sm font-semibold text-green-900 sm:text-base">Giver weekend</span>
+                <span className="bg-gray-100 text-gray-700 shrink-0 whitespace-nowrap rounded-full px-2.5 py-1.5 text-center text-xs font-medium sm:min-w-[120px] sm:px-3 sm:text-sm border border-gray-200">
                   5 – 7 maart
                 </span>
               </li>
-              <li className="flex justify-between items-center bg-green-50 px-4 py-3 min-h-[52px] rounded-md">
-                <span className="font-semibold text-green-900">Jins weekend</span>
-                <span className="bg-gray-100 text-gray-700 text-sm px-3 py-1.5 rounded-full font-medium whitespace-nowrap min-w-[120px] text-center border border-gray-200">
+              <li className="flex items-center justify-between gap-3 bg-green-50 px-3 py-3 min-h-[52px] rounded-md sm:px-4">
+                <span className="min-w-0 text-sm font-semibold text-green-900 sm:text-base">Jins weekend</span>
+                <span className="bg-gray-100 text-gray-700 shrink-0 whitespace-nowrap rounded-full px-2.5 py-1.5 text-center text-xs font-medium sm:min-w-[120px] sm:px-3 sm:text-sm border border-gray-200">
                   5 – 7 maart
                 </span>
               </li>

@@ -1,9 +1,9 @@
-import kapoenenImage from "./images/groepen/kapoenen.jpg";
-import welkasImage from "./images/groepen/welkas.jpg";
-import wolvenImage from "./images/groepen/wolven.jpg";
-import jonggiversImage from "./images/groepen/jonggivers.jpg";
-import giversImage from "./images/groepen/givers.jpg";
-import jinsImage from "./images/groepen/jins.png";
+import kapoenenImage from "./images/groepen/kapoenen.avif";
+import welkasImage from "./images/groepen/welkas.avif";
+import wolvenImage from "./images/groepen/wolven.avif";
+import jonggiversImage from "./images/groepen/jonggivers.avif";
+import giversImage from "./images/groepen/givers.avif";
+import jinsImage from "./images/groepen/jins.avif";
 
 export const groepenData = [
   {
